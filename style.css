@@ -1,0 +1,144 @@
+:root {
+    --base-font-size: 16px;
+    --nav-font-size: 13px;
+    --logo-width: 110px;
+    --avatar-size: 34px;
+    --card-width: 200px;
+    --card-gap: 10px;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: var(--base-font-size);
+    background: #0b0b0b;
+    color: #efefef;
+    margin: 0;
+}
+
+nav {
+    font-size: var(--nav-font-size);
+}
+
+.logoNetflix {
+    max-width: var(--logo-width);
+    height: auto;
+    display: block;
+}
+
+.netflixUser,
+.userAccount {
+    width: var(--avatar-size);
+    height: var(--avatar-size);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dropdown-menu {
+    font-size: 12px;
+}
+
+.trending,
+.watch,
+.releases {
+    width: 100%;
+    padding: 36px 0;
+    box-sizing: border-box;
+}
+
+.slider-wrap {
+    position: relative;
+    overflow: visible;
+    padding: 6px 0;
+}
+
+.slider-tr {
+    display: flex;
+    gap: var(--card-gap);
+    transition: transform 0.4s ease;
+}
+
+.card {
+    min-width: var(--card-width);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #111;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card:hover {
+    transform: scale(1.12);
+    z-index: 5;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    width: 36px;
+    height: 48px;
+    border-radius: 4px;
+    cursor: pointer;
+    z-index: 1000;
+
+}
+
+.arrow.l {
+    left: -10px;
+    transform: translate(-50%, -50%);
+}
+
+.arrow.r {
+    right: -10px;
+    transform: translate(50%, -50%);
+}
+
+
+@media (max-width: 600px) {
+    :root {
+        --card-width: 140px;
+        --logo-width: 86px;
+        --avatar-size: 28px;
+    }
+
+    .arrow {
+        width: 30px;
+        height: 40px;
+        font-size: 14px;
+    }
+}
+
+.carousel .card {
+    min-width: 0;
+    width: 220px;
+}
+
+.carousel .card img {
+    height: 120px;
+    object-fit: cover;
+}
+
+.carousel .d-flex>.card {
+    display: inline-block;
+}
+
+.image-placeholder {
+    border: 2px dashed #444;
+    color: #999;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    box-sizing: border-box;
+    background: #0f0f0f;
+}
